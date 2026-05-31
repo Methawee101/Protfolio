@@ -35,7 +35,7 @@ const projects = [
     title: "Van Booking Mobile Application (RodTuu)",
     description:
       "ระบบจัดการการจองรถตู้ สร้างขึ้นมาเพื่อความสะดวกในการจองรถตู้ซึ่งช่วยลดความยุ่งยากในการจองผ่านช่องทางเดิม เช่น การจองหน้างานหรือจองผ่านโทรศัพท์ และผู้จองสามารถตรวจสอบรอบรถผ่านบนแอปพลิเคชั่นได้ด้วยตนเอง",
-    image: "/projectImage/rodtuu.png",
+    image: "/projectImage/Rodtuu.png",
     tech: ["React Native", "Node.js", "Express", "SQLite"],
     github: "https://github.com/auhmaugmaufm/bus-booking-app",
     // demo: "#",
