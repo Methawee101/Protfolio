@@ -4,53 +4,69 @@ import { motion } from "framer-motion";
 import { FaGithub } from "react-icons/fa";
 
 const skills = {
-  Languages: ["Java", "JavaScript", "TypeScript", "Python","C"],
-  frontend: ["React", "React Native","Next.js","Flutter", "Tailwind CSS"],
-  backend: ["Node.js","Express.js","Spring Boot", "REST API"],
-  databases: ["MongoDB", "PostgreSQL","SQLite"],
+  Languages: ["Java", "JavaScript", "TypeScript", "Python", "C"],
+  frontend: ["React", "React Native", "Next.js", "Flutter", "Tailwind CSS"],
+  backend: ["Node.js", "Express.js", "Spring Boot", "REST API"],
+  databases: ["MongoDB", "PostgreSQL", "SQLite"],
   tools: ["Git", "GitHub", "Postman", "Figma", "Draw.io"],
 };
 
 const projects = [
   {
+    title:
+      "Centralized Feature Guide System CMS + Knowledge Management Platform",
+    description:
+      "ระบบ Centralized Feature Guide System สำหรับรวบรวมและจัดการคู่มือฟีเจอร์ต่าง ๆ ภายในทีมไว้ในศูนย์กลางเดียว",
+    image: "/projectImage/Tutorial.png",
+    tech: ["Next.js", "Node.js", "Express", "MongoDB"],
+    github: "https://github.com/Methawee101/Tutorial",
+    demo: "https://tutorial-eeowpe4ya-methawees-projects-75b62a46.vercel.app/",
+  },
+  {
     title: "Financial Management System for mobile application",
     description: "แอปจัดการรายรับรายจ่าย พร้อม OCR อ่านข้อมูลจากสลิปอัตโนมัติ",
-    image:
-      "/projectImage/imageFinance.png",
+    image: "/projectImage/imageFinance.png",
     tech: ["Flutter", "Node.js", "Express", "SQLite"],
-    github: "https://github.com/auhmaugmaufm/financial-management-with-transfer-slip",
-    demo: "#",
+    github:
+      "https://github.com/auhmaugmaufm/financial-management-with-transfer-slip",
+    // demo: "#",
   },
   {
     title: "Van Booking Mobile Application (RodTuu)",
     description:
-      "ระบบจัดการการจองรถตู้ ",
-    image:
-      "/projectImage/rodtuu.png",
-    tech: ["React Native", "Node.js","Express", "SQLite"],
+      "ระบบจัดการการจองรถตู้ สร้างขึ้นมาเพื่อความสะดวกในการจองรถตู้ซึ่งช่วยลดความยุ่งยากในการจองผ่านช่องทางเดิม เช่น การจองหน้างานหรือจองผ่านโทรศัพท์ และผู้จองสามารถตรวจสอบรอบรถผ่านบนแอปพลิเคชั่นได้ด้วยตนเอง",
+    image: "/projectImage/rodtuu.png",
+    tech: ["React Native", "Node.js", "Express", "SQLite"],
     github: "https://github.com/auhmaugmaufm/bus-booking-app",
-    demo: "#",
+    // demo: "#",
   },
   {
-    title: "Centralized Feature Guide System CMS + Knowledge Management Platform",
-    description: "ระบบจัดการคู่มือการใช้งานและฐานความรู้สำหรับองค์กร",
-    image:
-      "https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1200&auto=format&fit=crop",
-    tech: ["Next.js", "Node.js", "Express", "MongoDB"],
-    github: "https://github.com/Methawee101/Tutorial",
-    demo: "#",
+    title: "ระบบสารสนเทศสวนผลไม้ตามฤดูการ",
+    description:
+      "เป็นการวิเคราะห์และออกแบบระบบสารสนเทศสำหรับสวนผลไม้ตามฤดูการ เพื่อเป็นประโยชน์ในการจัดการสวนผลไม้ตามฤดูการ",
+    image: "/projectImage/image1.png",
+    tools: ["Draw.io", "Figma"],
+  },
+  {
+    title: "ระบบฐานข้อมูลสำหรับการขนส่งพัสดุ",
+    description:
+      "เป็นการวิเคราะห์ระบบฐานข้อมูลสำหรับการขนส่งพัสดุ เพื่อเป็นประโยชน์ในการจัดการข้อมูลและการดำเนินงานของบริษัทขนส่งพัสดุ",
+    image: "/projectImage/image.png",
+    tools: ["Draw.io"],
   },
 ];
 
 const certificates = [
   {
-    title: "Software Engineering workshop featuring teamwork and knowledge sharing with Bangkok Bank technology experts",
+    title:
+      "Software Engineering workshop featuring teamwork and knowledge sharing with Bangkok Bank technology experts",
     issuer: "Bangkok Bank",
     year: "2026",
     link: "/cer/Certificate_BBL.pdf",
   },
   {
-    title: "ทักษะด้านปัญญาประดิษฐ์และประยุกต์ใช้แพลตฟอร์ม AI for Thai ประจำปี 2568",
+    title:
+      "ทักษะด้านปัญญาประดิษฐ์และประยุกต์ใช้แพลตฟอร์ม AI for Thai ประจำปี 2568",
     issuer: "ศูนย์อิเล็กทรอนิกส์และคอมพิวเตอร์แห่งชาติ (NECTEC)",
     year: "2025",
     link: "/cer/AI.pdf",
@@ -66,7 +82,7 @@ const certificates = [
     issuer: "freeCodeCamp",
     year: "2024",
     link: "/cer/ResponsiveWebDesign.png",
-  }
+  },
 ];
 
 export default function PortfolioPage() {
@@ -103,16 +119,13 @@ export default function PortfolioPage() {
               href="https://github.com"
               className="flex items-center gap-2 rounded-2xl bg-[#c9a27e] px-6 py-3 font-medium text-black transition hover:scale-105"
             >
-              <span>🐙</span>
               GitHub
             </a>
 
-           
-
             <a
-               href="/resume/Methawee-Resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
+              href="/resume/Methawee-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 rounded-2xl border border-[#5f4634] px-6 py-3 transition hover:bg-[#2d221b]"
             >
               <span>📄</span>
@@ -164,32 +177,49 @@ export default function PortfolioPage() {
                 </p>
 
                 <div className="mb-6 flex flex-wrap gap-2">
-                  {project.tech.map((item) => (
-                    <span
-                      key={item}
-                      className="rounded-full bg-[#3b2a20] px-3 py-1 text-sm text-[#d8b08b]"
-                    >
-                      {item}
-                    </span>
-                  ))}
+                  {project.tech &&
+                    project.tech.map((item) => (
+                      <span
+                        key={item}
+                        className="rounded-full bg-[#3b2a20] px-3 py-1 text-sm text-[#d8b08b]"
+                      >
+                        {item}
+                      </span>
+                    ))}
+                </div>
+
+                <div className="mb-6 flex flex-wrap gap-2">
+                  {project.tools &&
+                    project.tools.map((item) => (
+                      <span
+                        key={item}
+                        className="rounded-full bg-[#3b2a20] px-3 py-1 text-sm text-[#d8b08b]"
+                      >
+                        {item}
+                      </span>
+                    ))}
                 </div>
 
                 <div className="flex gap-3">
-                  <a
-                    href={project.github}
-                    className="flex items-center gap-2 rounded-xl bg-[#c9a27e] px-4 py-2 text-sm font-medium text-black transition hover:scale-105"
-                  >
-                    <FaGithub size={16} />
-                    GitHub
-                  </a>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      className="flex items-center gap-2 rounded-xl bg-[#c9a27e] px-4 py-2 text-sm font-medium text-black transition hover:scale-105"
+                    >
+                      <FaGithub size={16} />
+                      GitHub
+                    </a>
+                  )}
 
-                  <a
-                    href={project.demo}
-                    className="flex items-center gap-2 rounded-xl border border-[#5f4634] px-4 py-2 text-sm transition hover:bg-[#2d221b]"
-                  >
-                    <span>↗</span>
-                    Demo
-                  </a>
+                  {project.demo && (
+                    <a
+                      href={project.demo}
+                      className="flex items-center gap-2 rounded-xl border border-[#5f4634] px-4 py-2 text-sm transition hover:bg-[#2d221b]"
+                    >
+                      <span>↗</span>
+                      Demo
+                    </a>
+                  )}
                 </div>
               </div>
             </motion.div>
@@ -218,11 +248,11 @@ export default function PortfolioPage() {
                 Completed in {cert.year}
               </p>
 
-            <a href={cert.link} target="_blank" rel="noopener noreferrer">
-              <button className="rounded-xl bg-[#c9a27e] px-4 py-2 text-sm font-medium text-black transition hover:scale-105">
-                View Certificate
-              </button>
-            </a>
+              <a href={cert.link} target="_blank" rel="noopener noreferrer">
+                <button className="rounded-xl bg-[#c9a27e] px-4 py-2 text-sm font-medium text-black transition hover:scale-105">
+                  View Certificate
+                </button>
+              </a>
             </div>
           ))}
         </div>
@@ -231,7 +261,7 @@ export default function PortfolioPage() {
       <footer className="border-t border-[#3a2b21] py-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 md:flex-row">
           <p className="text-[#d8cfc8]">© 2026 Methawee Portfolio</p>
-
+{/* 
           <div className="flex gap-4">
             <a
               href="mailto:yourmail@gmail.com"
@@ -246,7 +276,7 @@ export default function PortfolioPage() {
             >
               <span>🐙</span>
             </a>
-          </div>
+          </div> */}
         </div>
       </footer>
     </main>
